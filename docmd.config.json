@@ -33,6 +33,8 @@
     }
   },
   "plugins": {
+    "ai": false,
+    "mdx": false,
     "search": {},
     "mermaid": {},
     "llms": {},

@@ -13,3 +13,6 @@ CMakeUserPresets.json
 /node_modules/
 /site/
 /.nav-generated.json
+
+# docmd cache
+/.docmd/
